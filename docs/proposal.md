@@ -1,0 +1,15 @@
+# Growth and inclusion in one Fulton County census tract
+
+Jodan Louis · CCIS 301 · Capstone planning phase
+
+My project starts with a question about Fulton County census tract 13121008203. How does income growth in this area compare with measures of economic and educational inclusion? I chose this tract because the 2025 Mastercard Inclusive Growth Score report shows a difference worth exploring. Using the Urban-Rural benchmark, the tract has an overall score of 31. Its Community pillar has a growth score of 46 and an inclusion score of 11. I want someone using my dashboard to see which measures sit behind those two numbers.
+
+I chose the Mastercard dataset because it lets me look at one area and use the same comparison group across several measures. For example, the report shows per capita income growth of 30.3% for the tract and 16.6% for the benchmark. Early education enrollment is 10.1% for the tract and 25.5% for the benchmark. A community organization could use those figures to start a conversation with families about access to early education. The figures alone cannot tell us why enrollment differs or which families experienced income gains.
+
+I will build three interactive charts in Streamlit. The first will compare scores for Place, Economy, and Community. The second will show inclusion and growth side by side for selected pillars. The third will let the user pick a Community indicator and compare its tract value with its benchmark in the original units. Selecting early education enrollment, for example, should show a gap of 15.4 percentage points. A table below the chart will show the source values so a reader can check the calculation.
+
+I will keep a copy of the source report in Google Cloud Storage and record the tract, year, and benchmark with each observation. I will check the CSV entries against the report before loading them into SQLite. The database will link each pillar and indicator to its report. FastAPI will provide separate routes for importing a report, retrieving pillar scores, and retrieving indicators. Where Mastercard shows a dash, I will leave the value empty. Spending per capita illustrates why this matters. The site gives it a score of 32 even though its underlying tract and benchmark amounts are unavailable.
+
+I am completing this project individually. I will handle the database, API, dashboard, diagrams, and tests. I will track each milestone with GitHub Issues and use GitHub Actions to run checks before releasing a dashboard update. My first checks will confirm that all three pillars appear, that the Community score gap is 35 points, and that missing spending amounts display as unavailable. I will use only aggregate data and label the selected year and benchmark on every chart. A short source note will identify the six Community indicators included in this version. Keeping the focus on one tract will help readers understand the scope before drawing conclusions about the rest of Fulton County.
+
+Source: [Mastercard Center for Inclusive Growth, Inclusive Growth Score](https://app.inclusivegrowthscore.com/login?country=us), Fulton County tract 13121008203, 2025, Urban-Rural benchmark.

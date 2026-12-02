@@ -1,0 +1,19 @@
+tract_id,year,benchmark,pillar,category,metric,unit,tract_value,benchmark_value,score
+13121008203,2025,Urban-Rural,Place,Growth,Net Occupancy,percent,-46.9,-0.3,30
+13121008203,2025,Urban-Rural,Place,Growth,Residential Real Estate Value,percent,-11.2,47.3,16
+13121008203,2025,Urban-Rural,Place,Inclusion,Acres of Park Land,percent,1.7,4.1,25
+13121008203,2025,Urban-Rural,Place,Inclusion,Affordable Housing,percent,73.2,72.2,54
+13121008203,2025,Urban-Rural,Place,Inclusion,Internet Access,percent,72.6,91.6,5
+13121008203,2025,Urban-Rural,Place,Inclusion,Travel Time to Work,percent,42.7,56.6,19
+13121008203,2025,Urban-Rural,Economy,Growth,New Businesses,percent,13.0,9.8,51
+13121008203,2025,Urban-Rural,Economy,Growth,Spend Growth,percent,,,51
+13121008203,2025,Urban-Rural,Economy,Growth,Small Business Loans,percent,0.0,0.0,38
+13121008203,2025,Urban-Rural,Economy,Inclusion,Minority/Women Owned Businesses,percent,1.1,2.4,16
+13121008203,2025,Urban-Rural,Economy,Inclusion,Labor Market Engagement Index,index,47.0,60.0,38
+13121008203,2025,Urban-Rural,Economy,Inclusion,Commercial Diversity,percent,4.1,4.8,40
+13121008203,2025,Urban-Rural,Community,Growth,Personal Income,percent,30.3,16.6,60
+13121008203,2025,Urban-Rural,Community,Growth,Spending per Capita,percent,,,32
+13121008203,2025,Urban-Rural,Community,Inclusion,Female Above Poverty,percent,72.0,88.7,14
+13121008203,2025,Urban-Rural,Community,Inclusion,Gini Coefficient,coefficient,0.5,0.4,14
+13121008203,2025,Urban-Rural,Community,Inclusion,Early Education Enrollment,percent,10.1,25.5,13
+13121008203,2025,Urban-Rural,Community,Inclusion,Health Insurance Coverage,percent,78.4,95.1,2

@@ -1,0 +1,7 @@
+tract_id,year,benchmark,category,metric,unit,tract_value,benchmark_value,score
+13121008203,2025,Urban-Rural,Growth,Personal Income (per capita income growth),percent,30.3,16.6,60
+13121008203,2025,Urban-Rural,Growth,Spending per Capita,,,,32
+13121008203,2025,Urban-Rural,Inclusion,Female Above Poverty,percent,72.0,88.7,14
+13121008203,2025,Urban-Rural,Inclusion,Gini Coefficient,coefficient,0.5,0.4,14
+13121008203,2025,Urban-Rural,Inclusion,Early Education Enrollment,percent,10.1,25.5,13
+13121008203,2025,Urban-Rural,Inclusion,Health Insurance Coverage,percent,78.4,95.1,2
