@@ -1,0 +1,12 @@
+.....                                                                    [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+src/backend/__init__.py       0      0   100%
+src/backend/main.py         106     10    91%   143-153
+src/frontend/helpers.py      13      0   100%
+-------------------------------------------------------
+TOTAL                       119     10    92%
+5 passed in 0.55s

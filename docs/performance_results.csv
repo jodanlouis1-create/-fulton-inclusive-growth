@@ -1,0 +1,9 @@
+stage,endpoint,requests,mean_ms,median_ms,p95_ms
+before_index,/health,100,0.432,0.402,0.6
+before_index,/reports,100,0.651,0.595,0.978
+before_index,/indicators,100,1.441,1.323,1.82
+before_index,/indicators?pillar=Economy,100,1.04,0.974,1.395
+after_index,/health,100,0.61,0.574,0.668
+after_index,/reports,100,0.758,0.75,0.882
+after_index,/indicators,100,1.065,1.038,1.288
+after_index,/indicators?pillar=Economy,100,0.854,0.827,1.064
